@@ -1,5 +1,3 @@
 +++
 title = 'Research'
 +++
-
-Coming soon

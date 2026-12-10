@@ -1,7 +1,6 @@
 +++
 title = 'Bachelor Thesis (pt-br)'
 date = 2026-12-02T03:12:50-03:00
-draft = true
 +++
 
 **Tema:** Avaliação de Mecanismos para Aprimoramento de Estimativa de Profundidade por meio de Fusão de Sensores em Robôs Móveis
